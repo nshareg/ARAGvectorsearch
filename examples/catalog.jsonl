@@ -1,0 +1,12 @@
+{"id":"doc-001","vector":[0.1,0.2,0.1,0.0],"metadata":{"category":"engineering","year":2024,"public":true,"tenant":"alpha"},"description":"Graph search fundamentals"}
+{"id":"doc-002","vector":[0.2,0.1,0.2,0.1],"metadata":{"category":"engineering","year":2025,"public":true,"tenant":"alpha"},"description":"Practical nearest neighbors"}
+{"id":"doc-003","vector":[0.0,0.3,0.1,0.2],"metadata":{"category":"research","year":2023,"public":false,"tenant":"beta"},"description":"Vector distance kernels"}
+{"id":"doc-004","vector":[0.3,0.0,0.2,0.2],"metadata":{"category":"engineering","year":2026,"public":false,"tenant":"beta"},"description":"Memory ownership in Java"}
+{"id":"doc-005","vector":[1.0,1.1,1.0,0.9],"metadata":{"category":"design","year":2024,"public":true,"tenant":"alpha"},"description":"Interfaces for data tools"}
+{"id":"doc-006","vector":[1.2,0.9,1.1,1.0],"metadata":{"category":"design","year":2025,"public":true,"tenant":"beta"},"description":"Readable search results"}
+{"id":"doc-007","vector":[0.9,1.0,0.8,1.2],"metadata":{"category":"research","year":2026,"public":false,"tenant":"alpha"},"description":"Eligibility and graph traversal"}
+{"id":"doc-008","vector":[1.1,1.2,1.0,0.8],"metadata":{"category":"design","year":2023,"public":false,"tenant":"beta"},"description":"Designing metadata filters"}
+{"id":"doc-009","vector":[2.0,2.1,1.9,2.0],"metadata":{"category":"research","year":2024,"public":true,"tenant":"alpha"},"description":"Deterministic index construction"}
+{"id":"doc-010","vector":[2.2,1.8,2.1,2.0],"metadata":{"category":"research","year":2025,"public":true,"tenant":"beta"},"description":"Off-heap vector storage"}
+{"id":"doc-011","vector":[1.8,2.0,2.2,2.1],"metadata":{"category":"engineering","year":2026,"public":false,"tenant":"alpha"},"description":"Search instrumentation"}
+{"id":"doc-012","vector":[2.1,1.9,2.0,1.8],"metadata":{"category":"engineering","year":2025,"public":true,"tenant":"beta"},"description":"Bulk dataset ingestion"}
